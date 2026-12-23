@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="title"><title id="title">Desk reservation interface study showing a visible blue keyboard focus ring</title>
+<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0h18" stroke="#5c8a7b" stroke-width=".7" fill="none" opacity=".45"/></pattern></defs>
+<rect x="1" y="1" width="718" height="468" rx="3" fill="#b7d6c7" stroke="#7ea697"/><rect x="20" y="20" width="680" height="430" fill="url(#grid)"/>
+<rect x="131" y="100" width="456" height="293" rx="9" fill="#477769" opacity=".4"/><rect x="113" y="80" width="455" height="293" rx="9" fill="#fbfcf4" stroke="#143c38" stroke-width="2"/>
+<rect x="113" y="81" width="455" height="33" rx="8" fill="#143c38"/><circle cx="132" cy="97" r="3" fill="#edac8f"/><circle cx="146" cy="97" r="3" fill="#e4f1e5"/><circle cx="160" cy="97" r="3" fill="#e4f1e5"/>
+<text x="143" y="155" fill="#152b29" style="font: bold 24px sans-serif">Choose a study desk</text><text x="143" y="181" fill="#344641" style="font: 13px sans-serif">A local preview. No seat is reserved.</text>
+<rect x="141" y="199" width="400" height="46" rx="3" fill="#e8f4e6" stroke="#1531a0" stroke-width="3"/><circle cx="161" cy="223" r="8" fill="white" stroke="#1c6155" stroke-width="2"/><circle cx="161" cy="223" r="4" fill="#1c6155"/><text x="182" y="227" fill="#152b29" style="font: bold 13px sans-serif">Tuesday · 10:00</text>
+<rect x="143" y="258" width="394" height="37" rx="3" fill="#f0f6ee" stroke="#a4bcad"/><circle cx="161" cy="276" r="8" fill="white" stroke="#81978b" stroke-width="2"/><text x="182" y="280" fill="#152b29" style="font: 13px sans-serif">Tuesday · 14:00</text>
+<rect x="143" y="315" width="123" height="29" fill="#1c6155"/><text x="156" y="334" fill="white" style="font: bold 12px sans-serif">Preview request</text>
+<path d="M539 221h76m0 0-17-17m17 17-17 17" stroke="#1531a0" fill="none" stroke-width="3"/><rect x="551" y="251" width="125" height="32" fill="#edac8f"/><text x="567" y="271" fill="#152b29" style="font: bold 14px monospace">FOCUS</text>
+<path d="M54 394v-52m0 52h74M660 58h-78m78 0v54" stroke="#155e54" stroke-width="2" fill="none"/></svg>

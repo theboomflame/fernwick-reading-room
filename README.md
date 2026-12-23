@@ -1,0 +1,4 @@
+# Fernwick Reading Room
+A fictional accessibility remediation portfolio demonstration by Theboomflame. The Earlier form deliberately retains selected barriers inside a labelled, isolated sample. Use the improved version to complete the same steps with native controls and named inputs. Neither preview books anything or sends data.
+
+Serve the flat project folder. For Vercel import it as Other/static with output directory `.`; no build command, packages, accounts or environment variables are needed. The private source archive contains the included HTML plus a generator and automated tests. Run `python3 build.py` to regenerate HTML, and `node --test tests.cjs` for data and contrast tests. Use the Test Notes page to repeat keyboard/reflow checks in a browser. This is a limited demonstration, not a WCAG certification.
