@@ -47,3 +47,35 @@ html{scroll-padding-block-start:8rem}
 body > header{position:sticky;inset-block-start:0;z-index:30;background:var(--paper)}
 .skip:focus{z-index:50}
 @media(max-width:640px){html{scroll-padding-block-start:8.75rem}}
+
+/* Motion belongs to the editorial walkthrough, never the test forms. */
+.ticket-replay{display:inline-flex;margin-top:14px}
+.fern-replay{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(21px,5vw,73px);padding-block:clamp(38px,6vw,86px);scroll-margin-top:18px;border-bottom:1px solid var(--line)}
+.fern-replay-note h2{font-size:clamp(2.25rem,5vw,4.4rem);margin-bottom:14px}
+.fern-replay-note p{font-size:1.05rem}
+.walk-controls{list-style:none;padding:0;display:grid;gap:7px;margin:21px 0 0}
+.walk-controls button{width:100%;max-width:340px;border:1px solid #7b9b8a;background:#fffefa;border-radius:5px;text-align:left;padding:9px 12px;font-weight:740}
+.walk-controls button[aria-pressed=true]{background:#143c38;color:#fff;border-color:#143c38}
+.walk-panels{min-width:0}
+.walk-panel{border:1px solid #b6cabe;padding:clamp(17px,4vw,34px);background:#fffefa;border-radius:5px;overflow-wrap:anywhere}
+.walk-panel+.walk-panel{margin-top:11px}
+.walk-panel h3{font-size:clamp(1.46rem,3vw,2.2rem);margin:0 0 16px}
+.walk-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.walk-comparison>div{border-top:2px solid #64897b;padding-top:8px}
+.walk-comparison h4{font-size:1.04rem;margin:0 0 7px}
+.walk-example{display:block;padding:8px;margin-block:5px 10px;background:#ebf1e8;border:1px solid #b8ccb9;border-radius:3px}
+.walk-focus{border:2px solid #1531a0}
+.walk-error{background:#faece8;color:#6c2713;border-color:#bc7e6b}
+.walk-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:760px){.fern-replay{grid-template-columns:1fr}}
+@media(max-width:510px){.walk-comparison{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){
+ .fern-home .hero h1,.fern-editorial .fern-guide-hero h1{animation:fern-intro 510ms cubic-bezier(.21,.61,.27,.99) both}
+ .fern-home .fern-ticket{animation:fern-ticket-in 580ms cubic-bezier(.2,.61,.31,1) both}
+ .fern-home .ticket-replay span{transition:transform 140ms ease}
+ .fern-home .ticket-replay:hover span,.fern-home .ticket-replay:focus-visible span{transform:translate(3px,-2px)}
+ .fern-editorial .walk-panel:not([hidden]){animation:fern-walk-in 240ms ease-out}
+}
+@keyframes fern-intro{from{opacity:.78;translate:0 6px}to{opacity:1;translate:0 0}}
+@keyframes fern-ticket-in{from{opacity:.82;translate:0 10px}to{opacity:1;translate:0 0}}
+@keyframes fern-walk-in{from{opacity:.66}to{opacity:1}}
