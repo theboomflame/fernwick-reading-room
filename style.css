@@ -13,3 +13,31 @@
 @media(max-width:930px){:root{--view:calc(100% - 52px)}.head-row{min-height:68px}.nav{gap:13px}.intro{padding-top:44px}.section{padding-block:53px}.hero .wrap{padding-block:50px}.demo-grid{gap:10px}.panel,.output{padding:13px}}
 @media(max-width:680px){:root{--view:calc(100% - 32px)}.head-row{min-height:65px;flex-wrap:wrap;gap:7px}.nav{width:100%;flex-wrap:wrap;gap:6px 15px;padding-bottom:9px}.js .nav:not(.open){display:none}.menu{display:none;background:none;border:1px solid var(--line);padding:6px 9px;min-height:39px}.js .menu{display:block}.brand{font-size:1.13rem}.brand svg{width:31px;height:31px}.nav a{font-size:.82rem}.hero .wrap,.intro,.phase-grid,.split,.evidence-grid,.demo-grid,.section-head{display:grid;grid-template-columns:1fr;gap:14px}.hero .wrap{padding-block:40px 29px}.hero h1{font-size:clamp(59px,12vw,82px)}.hero p{font-size:.92rem;margin:12px 0}.hero figure{border-left:none;padding:0}.section{padding-block:43px}.intro{padding-block:39px 25px}.intro h1{font-size:clamp(56px,11.2vw,74px)}.section h2{font-size:clamp(39px,10vw,57px)}.demo{padding-bottom:40px}.demo-head{display:block}.demo-head .textlink{min-height:28px}.times{grid-template-columns:1fr}.after-fields{grid-template-columns:1fr}.foot-row{grid-template-columns:1fr;padding-top:32px}.foot-nav{justify-content:flex-start}.foot-end{flex-direction:column}}
 html:not(.js) [data-desk-form],html:not(.js) [data-result]{display:none}
+
+/* Editorial pages layer: the original comparison layout stays intact. */
+.fern-home .hero{background:#dfebe1;padding:clamp(42px,8vw,116px) 0}
+.fern-home .hero>.wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.85fr);gap:clamp(28px,7vw,106px);align-items:center}
+.fern-home .hero h1,.fern-guide-hero h1{font-size:clamp(3rem,8.2vw,8.15rem);line-height:.92;letter-spacing:-.078em;max-width:10ch}
+.fern-home .hero p,.fern-guide-hero p{font-size:clamp(1.07rem,2.25vw,1.35rem);max-width:41ch;margin-block:24px}
+.fern-home .hero-actions{margin-top:26px}
+.fern-home .mainbtn,.fern-home .linebtn,.fern-editorial .mainbtn{border-radius:5px}
+.fern-ticket{position:relative;padding:clamp(18px,3vw,36px);background:#fffefa;border:1px solid #b6cabe;box-shadow:12px 12px 0 #c0d5c6;overflow-wrap:anywhere}
+.fern-ticket .ticket-tab{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #b6cabe;padding-bottom:16px;margin-bottom:27px;color:#354942;font-weight:700;font-size:.87rem}
+.fern-ticket h2{font-size:clamp(1.85rem,4vw,3.25rem)}
+.fern-ticket dl{margin:15px 0 0}
+.fern-ticket dl div{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-bottom:1px solid #cfddd4;padding:13px 0}
+.fern-ticket dd{margin:0;font-weight:700}
+.fern-ticket dt{color:#354942}
+.fern-home .hero .fern-ticket p{font-size:1rem;margin:19px 0 0}
+.fern-home .phase{padding:clamp(23px,4vw,48px)}
+.fern-method{background:#efddcf;padding-block:clamp(45px,7vw,90px)}
+.fern-method h2{font-size:clamp(2.3rem,5vw,4rem)}
+.fern-method p{margin-bottom:19px}
+.fern-guide-hero{background:#dfebe1;padding-block:clamp(45px,8vw,100px)}
+.fern-guide-hero h1{max-width:13ch}
+.fern-guide-grid{padding-block:clamp(36px,6vw,96px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+.fern-guide-grid article{border-top:2px solid #407268;padding-top:23px}
+.fern-guide-grid article>span{display:block;font-family:var(--mono);font-weight:700;color:#305a50;margin-bottom:10px}
+.fern-guide-grid h2{font-size:clamp(1.8rem,4vw,3.4rem);margin-block:0 16px}
+.fern-guide-grid p+p{margin-top:12px}
+@media(max-width:780px){.fern-home .hero>.wrap,.fern-guide-grid{grid-template-columns:1fr}.fern-home .hero h1{max-width:12ch}}
